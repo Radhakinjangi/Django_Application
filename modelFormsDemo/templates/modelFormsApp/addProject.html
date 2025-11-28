@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+
+        <title>Add Project</title>
+
+        <link rel="stylesheet" href="">
+    </head>
+    <body>
+        <h1> Add Project</h1>
+        <form method = "post">
+            <table>
+                {{form.as_table}}          
+                {% csrf_token %}
+            </table>
+            <input type="submit" value="Submit">   
+        </form>
+
+    </body>
+</html>

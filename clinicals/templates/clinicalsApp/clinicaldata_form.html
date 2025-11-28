@@ -1,0 +1,27 @@
+<<!DOCTYPE html>
+
+<html>
+    <head>
+
+        <title>Clinical data Creation</title>
+
+    </head>
+    <body>
+        <h2>Patient Details</h2> 
+        <ol>
+            <h3>First Name: {{patient.firstName}}</h3>
+            <h3>Last Name: {{patient.lastName}}</h3>
+            <h3>Age: {{patient.age}}</h3>
+        </ol>
+        <h2>Patient Clinical Data:</h2>
+        <form method='POST'>
+            
+            <table>
+                {{form.as_table}}
+            </table>
+            {% csrf_token %}
+            <input type="submit" value="Submit">
+        </form>
+
+    </body>
+</html>

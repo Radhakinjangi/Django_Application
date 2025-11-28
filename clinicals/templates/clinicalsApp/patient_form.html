@@ -1,0 +1,20 @@
+{%load static%}
+<html>
+    <head>
+
+        <title>Create Patient</title>
+        <link rel="stylesheet" href="{% static "css/clinicals.css" %}">
+  
+    </head>
+    <body>
+        <h2>Create Patient</h2>
+        <form method='POST'>
+            <table>
+                {{form.as_table}}
+                {% csrf_token %}
+            </table>
+            <br/>
+            <input type="submit" value="Save">
+        </form>
+    </body>
+</html>

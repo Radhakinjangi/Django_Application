@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+
+        <title>Student Info</title>
+
+        <link rel="stylesheet" href="">
+    </head>
+    <body>
+        <h1> Student Details:</h1>
+        {% if student_list %}
+        <table border="2">
+            <thead>
+                <th>ID</th>
+                <th>Firstname</th>
+                <th>lastName</th>
+                <th>Test Score</th>
+            </thead>
+            {% for p in student_list %}
+            <tr>
+                <td><a href="/{{p.id}}">{{p.id}}</a></td>
+                <td>{{p.firstName}}</td>
+                <td>{{p.lastName}}</td>
+                <td>{{p.testScore}}</td>
+                <td><a href="/delete/{{p.id}}">Delete</a></td>
+                <td><a href="/update/{{p.id}}">Update</a></td>
+            </tr>
+            {% endfor %}
+        </table>
+        <br/><br/><br/>
+        <a href="/create">Add Student</a>
+        {% else %}
+        <p>No results found</p>
+        {% endif %}
+        
+    </body>
+</html>

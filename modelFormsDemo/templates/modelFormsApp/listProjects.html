@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <title>Project List</title>
+
+        <link rel="stylesheet" href="">
+    </head>
+    <body>
+        {% comment %} to get data from view  {% endcomment %}
+        <h1>
+         {% if projects %}
+        <table>
+            <thead>
+                <th>startDate</th>
+                <th>endDate</th>
+                <th>Name</th>
+                <th>AssignedTo</th>
+                <th>Priority</th>
+            </thead>
+            {% for p in projects %}
+            <tr>
+                <td>{{p.startDate}}</td>
+                <td>{{p.endDate}}</td>
+                <td>{{p.name}}</td>
+                <td>{{p.assignedTo}}</td>
+                <td>{{p.priority}}</td>
+            </tr>
+            {% endfor %}
+        </table>
+        {% else %}
+        <p>No results found</p>
+        {% endif %}
+
+
+        <script src="" async defer></script>
+    </body>
+</html>

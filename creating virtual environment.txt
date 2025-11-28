@@ -1,0 +1,5 @@
+creating virtual environment
+
+1.python -m venv venv
+2.venv/scripts/activate
+3.deactivate
